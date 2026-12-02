@@ -26,7 +26,7 @@ test("builds the HiAPI video payload for HappyHorse 1.0 text-to-video", () => {
       size: "16:9",
     }),
     {
-      model: "happyhorse-1-0",
+      model: "happyhorse-1.0",
       input: {
         prompt: "A wuxia swordswoman leaps across temple rooftops at dusk",
         duration: 5,

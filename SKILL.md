@@ -7,7 +7,7 @@ metadata:
 
 # HiAPI HappyHorse 1.0 Video
 
-Use this skill when the user wants text-to-video generation through HiAPI's `happyhorse-1-0` model.
+Use this skill when the user wants text-to-video generation through HiAPI's `happyhorse-1.0` model.
 
 ## Requirements
 
@@ -72,7 +72,7 @@ with:
 
 ```json
 {
-  "model": "happyhorse-1-0",
+  "model": "happyhorse-1.0",
   "input": {
     "prompt": "...",
     "duration": 5,

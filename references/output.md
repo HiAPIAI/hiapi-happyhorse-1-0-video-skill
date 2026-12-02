@@ -1,6 +1,6 @@
 # Output Handling
 
-HiAPI `happyhorse-1-0` video generation is asynchronous:
+HiAPI `happyhorse-1.0` video generation is asynchronous:
 
 1. `POST /v1/tasks` creates a task and returns `data.taskId`.
 2. `GET /v1/tasks/{taskId}` returns task status.
@@ -12,7 +12,7 @@ The CLI prints JSON:
 
 ```json
 {
-  "model": "happyhorse-1-0",
+  "model": "happyhorse-1.0",
   "taskId": "video_task_123",
   "seconds": "5",
   "resolution": "1080p",
@@ -20,8 +20,8 @@ The CLI prints JSON:
   "outputs": [
     {
       "kind": "file",
-      "value": "/absolute/path/to/outputs/happyhorse-1-0-20260507-120000.mp4",
-      "path": "/absolute/path/to/outputs/happyhorse-1-0-20260507-120000.mp4",
+      "value": "/absolute/path/to/outputs/happyhorse-1.0-20260507-120000.mp4",
+      "path": "/absolute/path/to/outputs/happyhorse-1.0-20260507-120000.mp4",
       "mimeType": "video/mp4",
       "sourceUrl": "https://cdn.example.com/video.mp4"
     }

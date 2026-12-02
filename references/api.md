@@ -2,7 +2,7 @@
 
 ## Endpoint
 
-`happyhorse-1-0` uses HiAPI's unified async task API:
+`happyhorse-1.0` uses HiAPI's unified async task API:
 
 ```text
 POST https://api.hiapi.ai/v1/tasks
@@ -41,7 +41,7 @@ Text-to-video:
 
 ```json
 {
-  "model": "happyhorse-1-0",
+  "model": "happyhorse-1.0",
   "input": {
     "prompt": "A wuxia swordswoman leaps across temple rooftops at dusk",
     "duration": 5,
@@ -56,7 +56,7 @@ Text-to-video:
 
 | Parameter | Required | Notes |
 | --- | --- | --- |
-| `model` | yes | Must be `happyhorse-1-0`. |
+| `model` | yes | Must be `happyhorse-1.0`. |
 | `input.prompt` | yes | Text video instruction. Describe subject, motion, camera movement, style, and audio atmosphere. |
 | `input.duration` | no | Integer seconds from `3` to `15`. Defaults to `5`. |
 | `input.resolution` | no | `720p` or `1080p`. Defaults to `1080p`. |
