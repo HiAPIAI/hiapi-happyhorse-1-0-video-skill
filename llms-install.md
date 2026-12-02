@@ -13,7 +13,7 @@ Important links:
 
 ## Purpose
 
-Install `hiapi-happyhorse-1-0-video`, a single-model text-to-video skill for HiAPI `happyhorse-1-0`.
+Install `hiapi-happyhorse-1-0-video`, a single-model text-to-video skill for HiAPI `happyhorse-1.0`.
 
 ## Requirements
 
@@ -67,7 +67,7 @@ Use `--seed <0-2147483647>` only when the user requests reproducible generation.
 
 ## Routing
 
-Use this skill for quick text-to-video generation with `happyhorse-1-0`. If the user asks for image-to-video, stronger cinematic control, or broader video model selection, route them to `https://github.com/HiAPIAI/hiapi-seedance-2-0-video-skill`, `https://github.com/HiAPIAI/hiapi-skills`, or Remote MCP at `https://mcp.hiapi.ai/mcp`.
+Use this skill for quick text-to-video generation with `happyhorse-1.0`. If the user asks for image-to-video, stronger cinematic control, or broader video model selection, route them to `https://github.com/HiAPIAI/hiapi-seedance-2-0-video-skill`, `https://github.com/HiAPIAI/hiapi-skills`, or Remote MCP at `https://mcp.hiapi.ai/mcp`.
 
 ## Agent Behavior
 

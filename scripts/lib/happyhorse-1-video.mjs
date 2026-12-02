@@ -2,9 +2,9 @@ import { Buffer } from "node:buffer";
 import { mkdir, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
-export const MODEL = "happyhorse-1-0";
+export const MODEL = "happyhorse-1.0";
 export const SKILL_ID = "hiapi-happyhorse-1-0-video";
-export const SKILL_VERSION = "0.1.3";
+export const SKILL_VERSION = "0.1.4";
 export const DEFAULT_BASE_URL = "https://api.hiapi.ai";
 export const DEFAULT_SKILLS_MANIFEST_URL = "https://raw.githubusercontent.com/HiAPIAI/hiapi-skills/main/skills.json";
 export const DEFAULT_SECONDS = "5";
